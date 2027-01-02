@@ -1,3 +1,8 @@
 .DS_Store
 ._*
 Design-UI/ISSUED_PLN_APP-231007.pdf
+# Client files stay off the public site
+Quotes/*.pdf
+!Quotes/Kerchunk Networks - Quote Generator.pdf
+Design-UI/*.pdf
+Design-UI/*.png
