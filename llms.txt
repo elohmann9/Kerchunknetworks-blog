@@ -1,0 +1,27 @@
+# Kerchunk Networks
+
+> Kerchunk Networks LLC installs UniFi Wi-Fi, network cabling, and equipment racks for homes and small shops, and sets up Cradlepoint routers with dual-SIM failover and Starlink backup for fire engines. It is run by Erik Lohmann, a firefighter/paramedic. Founded in 2024.
+
+## Service area
+- On site: El Dorado County, California, including El Dorado Hills and Cameron Park
+- On site: San Mateo County, California
+- Remote support: nationwide
+
+## Services
+- Home and shop: UniFi Wi-Fi installs, cabling, labeled racks, and separate networks for smart devices and guests
+- Care Plan: $20 a month for install clients. Remote monitoring, firmware updates, and troubleshooting. No contract.
+- Fire engines: Cradlepoint R1900 and IBR1700 routers, FirstNet and Verizon, Starlink failover, and NetCloud fleet monitoring
+- Not offered: radio programming
+
+## Contact
+- Phone: 415-737-9223
+- Email: elohmann@kerchunknetworks.com
+- Booking: a one-hour onsite visit or a 30-minute call, from the contact page
+
+## Pages
+- [Home and shop Wi-Fi](https://kerchunknetworks.com/services-residential)
+- [Fire engines](https://kerchunknetworks.com/services-fire)
+- [Equipment](https://kerchunknetworks.com/equipment)
+- [Support and Care Plan](https://kerchunknetworks.com/support)
+- [About Erik](https://kerchunknetworks.com/about)
+- [Contact](https://kerchunknetworks.com/contact)
