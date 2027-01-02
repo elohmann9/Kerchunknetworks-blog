@@ -1,0 +1,205 @@
+/* Hero scroll moment: a quiet network path that draws as the visitor scrolls.
+   Existing copy, brand, and sections stay in place. */
+
+html {
+  background: var(--paper, #FFFDF8);
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+.hero-stage {
+  position: relative;
+  height: 300svh;
+}
+
+.hero-stage .hero {
+  position: sticky;
+  top: 64px;
+  min-height: 0;
+  height: calc(100svh - 64px);
+  overflow: hidden;
+  align-content: center;
+}
+
+.hero-grid {
+  position: absolute;
+  inset: -8% 0;
+  background-image:
+    linear-gradient(rgba(var(--maroon-rgb), .05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(var(--maroon-rgb), .05) 1px, transparent 1px);
+  background-size: 50px 50px;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.hero-stage .hero::before {
+  display: none;
+}
+
+.hero-path {
+  position: absolute;
+  left: 6%;
+  right: 6%;
+  bottom: 28px;
+  height: 92px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.hero-path svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-path .ghost {
+  fill: none;
+  stroke: rgba(91, 26, 34, 0.16);
+  stroke-width: 1.25;
+  stroke-dasharray: 3 7;
+}
+
+.hero-path .leg {
+  fill: none;
+  stroke: #D4A441;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+}
+
+.hero-path .node {
+  fill: #FFFDF8;
+  stroke: #5B1A22;
+  stroke-width: 1.5;
+}
+
+.hero-path .node.is-on {
+  fill: #D4A441;
+  stroke: #3E1116;
+}
+
+.hero-path .label {
+  font-family: var(--font-mono, "JetBrains Mono", ui-monospace, monospace);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  fill: #5B1A22;
+}
+
+.hero-path .rider-glow {
+  fill: #D4A441;
+  opacity: 0.28;
+}
+
+.hero-path .rider-core {
+  fill: #3E1116;
+}
+
+.hero-visual-ring,
+.hero-content {
+  will-change: transform;
+}
+
+@media (max-width: 900px) {
+  .hero-stage {
+    height: 380svh;
+  }
+
+  .hero-stage .hero {
+    top: 64px;
+    height: calc(100svh - 64px - 84px - env(safe-area-inset-bottom, 0px));
+    padding: 22px 20px 12px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+  }
+
+  .hero-stage .hero-badge {
+    margin-bottom: 14px;
+  }
+
+  .hero-stage .hero-divider {
+    margin: 12px 0;
+  }
+
+  .hero-stage .hero p {
+    margin-bottom: 16px;
+  }
+
+  .hero-stage .hero-visual {
+    margin-top: 4px;
+  }
+
+  .hero-stage .hero-visual-ring {
+    width: 132px;
+    height: 132px;
+  }
+
+  .hero-stage .hero-logo-video {
+    width: 104px;
+    height: 104px;
+  }
+
+  .hero-path {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    height: 64px;
+    margin: 2px 0 0;
+    flex: none;
+  }
+
+  .hero-path .label {
+    font-size: 9px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-stage {
+    height: auto;
+  }
+
+  .hero-stage .hero {
+    position: relative;
+    top: auto;
+    height: auto;
+    min-height: 88vh;
+    overflow: hidden;
+  }
+
+  .hero-grid,
+  .hero-visual-ring,
+  .hero-content {
+    transform: none !important;
+    will-change: auto;
+  }
+
+  .hero-visual-ring::before,
+  .hero-logo-video,
+  .hero-badge::before {
+    animation: none !important;
+  }
+
+  .hero-path .leg {
+    stroke-dashoffset: 0 !important;
+  }
+
+  .hero-path .rider {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) and (max-width: 900px) {
+  .hero-stage .hero {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    min-height: 88vh;
+  }
+}

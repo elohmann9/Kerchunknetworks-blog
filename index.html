@@ -1310,11 +1310,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       .nav-hamburger { display: flex; }
       .nav-flyout { display: none !important; width: 0 !important; height: 0 !important; overflow: hidden; }
     }
-    html, body { overflow-x: hidden; }
+    html, body { overflow-x: clip; }
 
   </style>
 
   <link rel="stylesheet" href="assets/css/brand.css">
+  <link rel="stylesheet" href="assets/css/hero-scroll.css">
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -1440,7 +1441,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 
 <!-- HERO -->
+<div class="hero-stage" id="hero-stage">
 <div class="hero">
+  <div class="hero-grid" aria-hidden="true"></div>
   <div class="hero-content">
     <div class="hero-badge">Connecting Fire, Field &amp; Family</div>
     <h1>
@@ -1453,6 +1456,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a class="ptt" href="https://cal.kerchunknetworks.com/erik/1hour" target="_blank" rel="noopener"><span class="ptt-key"><span class="ptt-label">Book an onsite visit</span></span></a>
       <a class="ptt-alt" href="https://cal.kerchunknetworks.com/erik" target="_blank" rel="noopener">30-minute call</a>
     </div>
+  </div>
+
+  <div class="hero-path" aria-hidden="true">
+    <svg viewBox="0 0 1000 120" preserveAspectRatio="xMidYMid meet">
+      <path class="ghost" d="M70 46 H500 H930" />
+      <path class="leg" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="0" d="M70 46 H500" />
+      <path class="leg" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="0" d="M500 46 H930" />
+      <circle class="node is-on" cx="70" cy="46" r="6" />
+      <circle class="node" cx="500" cy="46" r="6" />
+      <circle class="node" cx="930" cy="46" r="6" />
+      <text class="label" x="70" y="86" text-anchor="middle">Home</text>
+      <text class="label" x="500" y="86" text-anchor="middle">Shop</text>
+      <text class="label" x="930" y="86" text-anchor="middle">Engine</text>
+      <g class="rider" transform="translate(70 46)">
+        <circle class="rider-glow" r="10" />
+        <circle class="rider-core" r="3.5" />
+      </g>
+    </svg>
   </div>
 
   <div class="hero-visual">
@@ -1468,6 +1489,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </video>
     </div>
   </div>
+</div>
 </div>
 
 <!-- STATS BAR -->
@@ -1732,6 +1754,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a class="ptt" href="https://cal.kerchunknetworks.com/erik/1hour" target="_blank" rel="noopener"><span class="ptt-key"><span class="ptt-label">Book an onsite visit</span></span></a>
 </div>
 <script src="assets/js/motion.js"></script>
+<script src="assets/js/hero-scroll.js"></script>
 <script>
 (function(){
   var btn = document.getElementById('nav-hamburger');
